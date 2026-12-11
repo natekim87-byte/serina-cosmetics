@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERINA 세린아 코스메틱 — 피부가 먼저 편안해지는 시간</title>
+<meta name="description" content="세린아 코스메틱은 더마 스킨케어 세린아 더마, 메이크업 벨로위, 선케어 솔리안 선을 만드는 가상의 코스메틱 브랜드입니다.">
+<link rel="icon" href="assets/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announce">첫 구매 10% 쿠폰 · 30,000원 이상 무료배송 · 샘플 3종 증정 &nbsp;|&nbsp; 가상의 데모 사이트입니다</div>
+<header class="site"><div class="wrap bar">
+  <nav class="nav"><a href="#shop">스킨케어</a><a href="#shop">메이크업</a><a href="#shop">선케어</a><a href="#routine">루틴 찾기</a><a href="#science">성분 이야기</a></nav>
+  <button class="burger" aria-label="메뉴">☰</button>
+  <a class="logo" href="#top"><img src="assets/logo.svg" alt="SERINA 세린아 코스메틱"></a>
+  <div class="tools"><a href="brand.html" class="t-text">브랜드 가이드</a><button class="t-text">검색</button><button class="t-text">로그인</button><button class="cartbtn" id="cartBtn" aria-label="장바구니">장바구니 <b id="cartCount" hidden>0</b></button></div>
+</div></header>
+<div class="mnav" id="mnav"><a href="#shop">스킨케어</a><a href="#shop">메이크업</a><a href="#shop">선케어</a><a href="#routine">루틴 찾기</a><a href="#science">성분 이야기</a><a href="brand.html">브랜드 가이드</a></div>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div><span class="eyebrow">Derma · Make-up · Sun</span>
+    <h1>피부가 먼저<br><em>편안해지는</em> 시간</h1>
+    <p>시카, 판테놀, 세라마이드. 자극은 덜고 장벽은 채우는 더마 스킨케어. 아침의 선케어부터 밤의 리페어까지 하루 루틴을 세린아가 이어 줍니다.</p>
+    <div class="cta"><a class="btn btn-light" href="#shop">베스트 보러가기</a><a class="btn btn-line" href="#routine">내 루틴 찾기</a></div></div>
+  <div class="stage"><div class="gcard g1 hero-art" data-sku="SKU0015"></div><div class="gcard g2 hero-art" data-sku="SKU0011"></div><div class="gcard g3 hero-art" data-sku="SKU0037"></div>
+    <div class="chip-g cg1">★ 4.9 · 리뷰 2만 건+</div><div class="chip-g cg2">시카 진정 세럼 · ₩34,900</div></div>
+</div></div>
+<div class="marquee"><div><span>Calm Skin</span><span>Derma Lab</span><span>Make-up</span><span>Daily Sun</span><span>Calm Skin</span><span>Derma Lab</span><span>Make-up</span><span>Daily Sun</span></div></div>
+
+<section><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Our Brands</span><h2>세 개의 브랜드,<br>하나의 피부 철학</h2></div><p>스킨케어는 더마로, 색조는 가볍게, 자외선은 매일 편하게. 세린아의 세 브랜드를 만나보세요.</p></div>
+  <div class="brands">
+    <a class="bcard b1" href="#shop"><span data-art="SKU0011"></span><h3>세린아 더마</h3><p>피부 장벽을 채우는 더마 스킨케어와 바디 라인</p><span class="go">스킨케어 보기 →</span></a>
+    <a class="bcard b2" href="#shop"><span data-art="SKU0078"></span><h3>벨로위</h3><p>듀이, 블러, 벨벳. 질감으로 고르는 가벼운 색조</p><span class="go">메이크업 보기 →</span></a>
+    <a class="bcard b3" href="#shop"><span data-art="SKU0096"></span><h3>솔리안 선</h3><p>끈적임 없이 매일 바르는 선크림·선스틱·선세럼</p><span class="go">선케어 보기 →</span></a>
+  </div>
+</div></section>
+
+<section id="shop" style="background:#fff"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Shop</span><h2>지금 가장 사랑받는 제품</h2></div><p>리뷰가 많은 순서로 보여드려요. 카테고리 탭으로 바꿔 보세요.</p></div>
+  <div class="tabs" id="tabs"></div><div class="grid" id="grid"></div>
+  <div class="more" id="more"><button class="btn btn-line"></button></div>
+</div></section>
+
+<section id="routine"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Routine Finder</span><h2>고민 하나만 고르세요.<br>루틴은 저희가 짤게요</h2></div></div>
+  <div class="routine"><div><p style="color:var(--mute)">가장 신경 쓰이는 피부 고민을 선택하면 토너, 세럼, 크림, 선크림 4단계 루틴을 제안합니다.</p><div class="chips" id="rchips"></div></div>
+  <div><div class="steps" id="steps"></div><div class="total" id="rtotal"></div></div></div>
+</div></section>
+
+<section class="sci" id="science"><div class="wrap cols">
+  <div><span class="eyebrow">Ingredient Story</span><h2 style="margin-top:14px">덜어내고, 채우고,<br>지켜냅니다</h2>
+    <p class="lead">처방을 길게 늘어놓는 대신 피부가 필요한 성분 몇 가지에 집중합니다. 라인마다 주성분 하나를 정하고, 나머지는 그 성분이 일하도록 돕는 역할을 맡깁니다.</p>
+    <div class="stats"><div><b>9</b><small>주성분 라인</small></div><div><b>120</b><small>가지 제품</small></div><div><b>0</b><small>인공 색소·향 (더마 라인)*</small></div></div></div>
+  <div class="ings">
+    <div class="ing"><div class="dot" style="background:#5A9A86"></div><h4>시카 CICA</h4><p>붉어진 피부를 가라앉히는 진정 케어</p></div>
+    <div class="ing"><div class="dot" style="background:#B7A2D3"></div><h4>세라마이드</h4><p>무너진 장벽을 촘촘히 메우는 보습막</p></div>
+    <div class="ing"><div class="dot" style="background:#F0B04A"></div><h4>비타C</h4><p>칙칙한 피부 톤을 맑게 정돈</p></div>
+    <div class="ing"><div class="dot" style="background:#7FB0D1"></div><h4>판테놀</h4><p>건조하고 예민한 피부의 빠른 회복</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Reviews</span><h2>써 본 분들의 이야기</h2></div></div>
+  <div class="revs">
+    <div class="rev"><span class="stars">★★★★★</span><p>“환절기마다 올라오던 붉은기가 일주일 만에 가라앉았어요. 시카 세럼은 이제 떨어지면 불안합니다.”</p><small>시카 진정 세럼 · 30대 여성 · 민감성</small></div>
+    <div class="rev"><span class="stars">★★★★★</span><p>“선스틱이 하나 있으니 외출할 때 덧바르기가 정말 편해요. 백탁도 거의 없습니다.”</p><small>솔리안 선 톤업 선스틱 · 20대 여성 · 복합성</small></div>
+    <div class="rev"><span class="stars">★★★★☆</span><p>“벨벳 립 틴트는 번짐 없이 오래가요. 색이 너무 진하지 않아서 데일리로 딱입니다.”</p><small>벨로위 벨벳 립 틴트 · 20대 여성</small></div>
+  </div>
+</div></section>
+
+<section class="story"><div class="wrap cols">
+  <div class="art"><img src="assets/logo-mark.svg" alt=""></div>
+  <div><span class="eyebrow">Our Story</span><h2 style="margin-top:14px">세린아는<br>‘고요한 피부’라는 뜻이에요</h2>
+    <p>화장품 연구원 출신 창업자가 민감한 피부로 고생하던 시절, 성분표 앞에서 가장 오래 고민했던 기억에서 시작했습니다. 많이 넣는 것보다 필요한 것만 정확히 넣는 일. 세린아는 그 원칙으로 2021년부터 제품을 만들고 있어요.</p>
+    <p>명동 플래그십을 비롯한 전국 10개 매장과 올리브영, 쿠팡, 네이버 스마트스토어, 자사몰에서 만나보세요.</p>
+    <div class="sign">세린아 코스메틱 팀</div><br><a class="btn btn-dark" href="brand.html">브랜드 가이드 보기</a></div>
+</div></section>
+
+<div class="news"><div class="wrap"><h2>세린아의 새 소식</h2><p>신제품과 시즌 이벤트를 가장 먼저 받아보세요. 첫 구매 10% 쿠폰도 드려요.</p>
+  <form id="newsForm"><input type="email" required placeholder="이메일 주소 (예: name@example.com)" aria-label="이메일"><button class="btn btn-light">구독하기</button></form><div class="ok" id="newsOk"></div></div></div>
+</main>
+
+<footer><div class="wrap"><div class="cols">
+  <div><a class="logo" href="#top"><img src="assets/logo-white.svg" alt="SERINA"></a><p>고요한 피부를 위한 더마 코스메틱.<br>세린아 더마 · 벨로위 · 솔리안 선</p></div>
+  <div><h5>SHOP</h5><ul><li><a href="#shop">스킨케어</a></li><li><a href="#shop">메이크업</a></li><li><a href="#shop">선케어</a></li><li><a href="#shop">세트</a></li></ul></div>
+  <div><h5>STORES</h5><ul><li>명동 플래그십</li><li>더현대 여의도점</li><li>성수점 · 홍대점</li><li>스타필드 하남점</li></ul></div>
+  <div><h5>HELP</h5><ul><li>배송·교환·반품</li><li>자주 묻는 질문</li><li>고객센터 1588-0000</li><li><a href="brand.html">브랜드 가이드</a></li></ul></div>
+</div><div class="fine">* 이 사이트는 데모를 위해 만든 가상의 브랜드 사이트입니다. 브랜드, 제품, 성분 효능, 리뷰, 연락처는 모두 허구이며 실제 판매나 결제는 이뤄지지 않습니다. 제품 이름과 가격은 데모 데이터셋(ref_sku)을 따릅니다.<br>© 2026 SERINA Cosmetics (Created by Nathan Kim)</div></div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer"><header><h3>장바구니</h3><button id="closeCart" aria-label="닫기">✕</button></header><ul id="cartList"></ul>
+  <div class="foot"><div class="sum"><span>합계</span><b id="cartSum">₩0</b></div><div class="free" id="cartFree"></div><button class="btn btn-dark" style="width:100%;justify-content:center" id="buyBtn">구매하기</button></div></aside>
+
+<!-- 구매하기를 누르면 뜨는 안내 -->
+<dialog class="promo" id="promo" aria-labelledby="promoTitle">
+  <button class="x" id="promoClose" aria-label="닫기">✕</button>
+  <span class="eyebrow">Made with Tableau</span>
+  <p id="promoTitle">태블로로 이정도까지 할 수 있다니 놀랍지 않나요? 더 많은 정보를 원하시면 제 링크드인 프로필을 팔로우 해 주시고 태블로 Trial로 체험해보세요.</p>
+  <div class="links">
+    <a class="btn btn-dark" href="https://www.linkedin.com/in/natekim87/" target="_blank" rel="noopener">링크드인 프로필 팔로우 ↗</a>
+    <a class="btn btn-line" href="https://www.tableau.com/ko-kr/products/trial" target="_blank" rel="noopener">태블로 Trial 체험하기 ↗</a>
+  </div>
+</dialog>
+<script>
+  (function () {
+    const d = document.getElementById('promo');
+    document.getElementById('buyBtn').onclick = () => d.showModal();
+    document.getElementById('promoClose').onclick = () => d.close();
+    d.addEventListener('click', e => { if (e.target === d) d.close(); }); // 바깥을 누르면 닫힘
+  })();
+</script>
+<script src="assets/products.js"></script><script src="assets/art.js"></script><script src="assets/app.js"></script>
+</body></html>
