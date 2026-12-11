@@ -21,8 +21,9 @@ synthetic and does not describe any real business or person.
 
 Third-party material is not covered by this notice and remains under its own
 terms:
-  - Cormorant Garamond font (assets/CormorantGaramond-VF.ttf): SIL Open Font
-    License 1.1, by Christian Thalmann (Catharsis Fonts).
+  - Cormorant Garamond font (assets/CormorantGaramond-VF.ttf): Copyright 2015
+    The Cormorant Project Authors, by Christian Thalmann (Catharsis Fonts),
+    licensed under the SIL Open Font License 1.1 (full text: assets/OFL.txt).
   - Tableau and the Tableau logo are trademarks of Salesforce, Inc., used here
     only to identify the product the demo was built with.
 
