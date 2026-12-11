@@ -1,8 +1,10 @@
 <!DOCTYPE html>
+<!-- © 2026 Nathan Kim. All rights reserved. 무단 복제·수정·재배포를 금합니다. https://github.com/natekim87-byte/serina-cosmetics/blob/main/LICENSE -->
 <html lang="ko">
 <head>
-<script>window.SERINA_BUILD="d0110d760712";</script>
+<script>window.SERINA_BUILD="b256c7a50e8e";</script>
 <meta charset="utf-8">
+<meta name="copyright" content="© 2026 Nathan Kim. All rights reserved.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>세린아 코스메틱스 · 라이브 현황</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA3NCIgd2lkdGg9IjY0IiBoZWlnaHQ9Ijc0Ij48cGF0aCBkPSJNMzIgNEMzMiA0IDggMzAgOCA0NmEyNCAyNCAwIDAgMCA0OCAwQzU2IDMwIDMyIDQgMzIgNFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNCMUYzRiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KPHBhdGggZD0iTTMyIDU4VjMwTTMyIDQ0Yy03LTEtMTEtNS0xMi0xMSA3IDEgMTEgNSAxMiAxMVpNMzIgMzhjNi0xIDEwLTUgMTEtMTAtNiAxLTEwIDQtMTEgMTBaIiBmaWxsPSJub25lIiBzdHJva2U9IiMzQjFGM0YiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+">
@@ -211,6 +213,8 @@ body.intro-on #persona .tag{opacity:0}
 body:not(.dash-on) #persona .bubble{display:none}
 
 #foot{margin-top:18px;font-size:10.5px;color:var(--mute);text-align:center}
+#foot .copy-note{display:inline-block;margin-top:4px;color:var(--ink2)}
+#foot .copy-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 /* 넓은 화면: 왼쪽에 담당자가 서는 자리를 비워 둔다 */
 @media (min-width:1360px){
   #app{padding-left:236px;max-width:1800px}
@@ -254,7 +258,7 @@ body:not(.dash-on) #persona .bubble{display:none}
   </header>
   <div id="filters"></div>
   <main id="board"></main>
-  <footer id="foot">가상 데이터(세린아 코스메틱스 데모 mart, 2024-12-01 ~ <span id="maxd"></span>) · 원본 Tableau 워크북 「세린아 영업 실무 V_09」의 대시보드 8개와 필터 동작을 옮겼습니다 · 오늘 실시간 수치는 지난 4주 같은 요일 패턴으로 만든 시뮬레이션입니다</footer>
+  <footer id="foot">가상 데이터(세린아 코스메틱스 데모 mart, 2024-12-01 ~ <span id="maxd"></span>) · 원본 Tableau 워크북 「세린아 영업 실무 V_09」의 대시보드 8개와 필터 동작을 옮겼습니다 · 오늘 실시간 수치는 지난 4주 같은 요일 패턴으로 만든 시뮬레이션입니다<br><span class="copy-note">© 2026 Nathan Kim · <a href="https://github.com/natekim87-byte/serina-cosmetics/blob/main/LICENSE" target="_blank" rel="noopener">All rights reserved. 무단 복제·재배포 금지</a></span></footer>
 </div>
 
 <!-- 왼쪽 하단: 대시보드를 바라보는 담당자 -->
